@@ -1,0 +1,17 @@
+{
+  "name": "Rak Baca",
+  "short_name": "Rak Baca",
+  "description": "Pembaca buku digital pribadi ala Kindle: EPUB, PDF, Word, dan teks menjadi halaman yang nyaman di mata.",
+  "lang": "id",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fdfcf9",
+  "theme_color": "#fdfcf9",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
